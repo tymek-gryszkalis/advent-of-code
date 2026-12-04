@@ -17,7 +17,7 @@ def sort_by_pattern(priority: str, to_sort: str) -> list[str]:
     return sorted(to_sort, key=lambda ele: prDict[ele], reverse=True)
 
 
-def main():
+def main() -> None:
     program = INPUT_PATH.read_text().strip()
     if PART == 2:
         program = sort_by_pattern(PATTERN, program)
